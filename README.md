@@ -6,17 +6,19 @@ Systems software engineer specializing in backend architecture, distributed syst
 
 ## Architecture Portfolio
 
-### 1. Dashboards
+### 1. Applications
 
-Client-facing dashboards and consoles.
+Real, data-owning products. Each application keeps its datasets under `data/`
+and its local schemas under `schemas/`; cross-application database work belongs
+to `sql`.
 
 | Repository | Description |
 | :--- | :--- |
-| [`dashboard-devops`](https://github.com/gardusi-gustavo/dashboard-devops) | Internal operational dashboard monitoring ecosystem health, backups, and PR quotas |
-| [`dashboard-lottery`](https://github.com/gardusi-gustavo/dashboard-lottery) | Web interface for statistical lottery data visualization |
-| [`dashboard-news`](https://github.com/gardusi-gustavo/dashboard-news) | Web interface for aggregated news feeds |
-| [`dashboard-stocks`](https://github.com/gardusi-gustavo/dashboard-stocks) | Web interface for market analytics and stock metrics |
-| [`dashboard-wiki`](https://github.com/gardusi-gustavo/dashboard-wiki) | Personal knowledge base and system architecture specs |
+| [`devops`](https://github.com/gardusi-gustavo/devops) | Internal operations dashboard over local `data/devops/` and `data/progress/` |
+| [`lottery`](https://github.com/gardusi-gustavo/lottery) | Lottery statistics dashboard over local `data/lottery/` |
+| [`news`](https://github.com/gardusi-gustavo/news) | News reader over local `data/news/` |
+| [`stocks`](https://github.com/gardusi-gustavo/stocks) | B3 market dashboard over local `data/stocks/` |
+| [`wiki`](https://github.com/gardusi-gustavo/wiki) | Public wiki and media catalog over local `data/` and `docs/` |
 
 ### 2. Games
 
@@ -24,14 +26,14 @@ Interactive products.
 
 | Repository | Description |
 | :--- | :--- |
-| [`game-crosswords`](https://github.com/gardusi-gustavo/game-crosswords) | Algorithmic crossword puzzle application |
-| [`game-logic-grid`](https://github.com/gardusi-gustavo/game-logic-grid) | Deductive logic-grid puzzle application |
-| [`game-sudoku`](https://github.com/gardusi-gustavo/game-sudoku) | High-performance Sudoku generator and solver |
+| [`crosswords`](https://github.com/gardusi-gustavo/crosswords) | Algorithmic crossword puzzle application |
+| [`logic-grid`](https://github.com/gardusi-gustavo/logic-grid) | Deductive logic-grid puzzle application |
+| [`sudoku`](https://github.com/gardusi-gustavo/sudoku) | High-performance Sudoku generator and solver |
 
 ### 3. Languages and formats
 
 Schemas, formats, and language reference packages, one per extension.
-
+Alphabetical by the final repository name.
 
 | Repository | Description |
 | :--- | :--- |
@@ -60,29 +62,16 @@ Schemas, formats, and language reference packages, one per extension.
 | [`package-ui`](https://github.com/gardusi-gustavo/package-ui) | Pure HTML/CSS design tokens and structural layout partials |
 | [`package-wat`](https://github.com/gardusi-gustavo/package-wat) | Hand-written WebAssembly Text source, build, and runtime harness |
 | [`wit`](https://github.com/gardusi-gustavo/wit) | WebAssembly Component Model interfaces and worlds (`.wit`) |
+| [`package-yml`](https://github.com/gardusi-gustavo/package-yml) | Reusable YAML workflow definitions, caller templates, and workflow sync tooling |
 | [`package-zig`](https://github.com/gardusi-gustavo/package-zig) | Zig low-level memory control, C-interop, and cross-compilation reference |
-### 4. Operational data
 
-Datasets and data state.
-
-| Repository | Description |
-| :--- | :--- |
-| [`database-devops`](https://github.com/gardusi-gustavo/database-devops) | Sanitized repository health data, workflow metrics, and backup verification summaries |
-| [`database-lottery`](https://github.com/gardusi-gustavo/database-lottery) | Historical lottery draws, statistical result datasets, and validation seeds |
-| [`database-news`](https://github.com/gardusi-gustavo/database-news) | Aggregated news feed indices, daily article metadata, and text datasets |
-| [`database-stocks`](https://github.com/gardusi-gustavo/database-stocks) | Historical ticker data, daily market metrics, and quantitative datasets |
-| [`database-wiki`](https://github.com/gardusi-gustavo/database-wiki) | Structured knowledge-base pages and wiki indices consumed by dashboard-wiki |
-
-### 5. Meta and governance
-
-Workflows, templates, and the account profile.
+### 4. Meta and governance
 
 | Repository | Description |
 | :--- | :--- |
 | [`gardusi-gustavo`](https://github.com/gardusi-gustavo/gardusi-gustavo) | Account landing page, architecture portfolio, and organizational overview |
-| [`package-yml`](https://github.com/gardusi-gustavo/package-yml) | Reusable Actions workflows, caller templates, and workflow sync tooling |
 
-### 6. Private boundary
+### 5. Private boundary
 
 Operator-only.
 
@@ -92,23 +81,28 @@ Operator-only.
 
 ## GitHub metadata
 
-The repositories above are mirrored locally as `github/<prefix>/<repo>` — one directory per repository domain. Git runs over SSH; workflows use the built-in `GITHUB_TOKEN` inside each repository.
+The repositories above are mirrored locally as `github/<domain>/<repo>` — one
+directory per repository domain. Git runs over SSH; workflows use the built-in
+`GITHUB_TOKEN` inside each repository.
 
 | Domain | Local prefix | Repositories |
-| :--- | :--- | :--- |
-| Contracts | `contract/` | 6 |
-| Packages | `package/` | 21 |
-| Databases | `database/` | 5 |
+| :--- | :--- | ---: |
+| Applications | `app/` | 5 |
 | Games | `game/` | 3 |
-| Dashboards | `dashboard/` | 5 |
-| Meta | `meta/` | 2 |
+| Contracts | `contract/` | 5 |
+| Packages | `package/` | 22 |
+| Meta | `meta/` | 1 |
 
-Workflow logic lives in `package-yml`. The former `workflow-*` repositories are retired; no consumer repository carries a scheduled workflow.
+`xml` is the only planned addition; its scaffold is ready locally.
+
+Workflow logic lives in `package-yml`. The former `workflow-*` and
+`database-*` repositories are retired; no consumer repository carries a
+scheduled workflow.
 
 No personal access tokens and no GitHub Apps. The operator uses an SSH key; each workflow declares its own `GITHUB_TOKEN` permissions. Administration is never granted, so automation cannot delete a repository. The private repository is operator-only via SSH.
 
-- [Workspace manifest](https://github.com/gardusi-gustavo/contract-json/blob/main/governance/workspace.json)
-- [Local workspace runbook](https://github.com/gardusi-gustavo/contract-json/blob/main/docs/runbooks/local-workspace.md)
+- [Workspace manifest](https://github.com/gardusi-gustavo/json/blob/main/governance/workspace.json)
+- [Local workspace runbook](https://github.com/gardusi-gustavo/json/blob/main/docs/runbooks/local-workspace.md)
 
 ## Setup
 
@@ -116,16 +110,16 @@ Local workspace: `github/<prefix>/<repo>`, SSH for the operator, and no local co
 
 Prerequisites: git, python3, opencode, and an SSH key registered with GitHub.
 
-1. `mkdir -p ~/github/{contract,dashboard,database,game,package,meta}`
+1. `mkdir -p ~/github/{app,contract,game,package,meta}`
 2. `ssh-keygen -t ed25519 -f ~/.ssh/id_ed25519_github`
 3. Add the public key under Settings, SSH and GPG keys
-4. `git clone git@github.com:gardusi-gustavo/package-yml.git ~/github/meta/package-yml`
+4. `git clone git@github.com:gardusi-gustavo/package-yml.git ~/github/package/package-yml`
 5. Clone the rest with their SSH URLs; `opencode` for ongoing work
 
 Every consumer repository runs three imported workflows: `event-pull-request.yml`, `event-release.yml`, and `agent.yml`. The agent is invoked by a comment.
 
-- [Workspace manifest](https://github.com/gardusi-gustavo/contract-json/blob/main/governance/workspace.json)
-- [Local workspace runbook](https://github.com/gardusi-gustavo/contract-json/blob/main/docs/runbooks/local-workspace.md)
+- [Workspace manifest](https://github.com/gardusi-gustavo/json/blob/main/governance/workspace.json)
+- [Local workspace runbook](https://github.com/gardusi-gustavo/json/blob/main/docs/runbooks/local-workspace.md)
 
 ## Portable setup
 
@@ -133,7 +127,7 @@ Runs on any arm64 Android 12+ device: Termux, an Alpine container, and opencode.
 
 Minimum: 8 GB RAM and 128 GB storage. Day to day the device is only a terminal and a review screen; CI and the agents run in GitHub Actions.
 
-- [Portable setup runbook](https://github.com/gardusi-gustavo/contract-json/blob/main/docs/runbooks/portable-setup.md)
+- [Portable setup runbook](https://github.com/gardusi-gustavo/json/blob/main/docs/runbooks/portable-setup.md)
 
 ## Operating model
 
@@ -158,8 +152,8 @@ Hardest first: review and merge at the start of the day, triage the inbox at the
 
 Agents add issues, comments, labels, and pull requests. They never create or delete repositories, never change settings, and never edit or delete issues or pull requests.
 
-- [Operating model](https://github.com/gardusi-gustavo/contract-json/blob/main/docs/runbooks/operating-model.md)
-- [Operating budgets](https://github.com/gardusi-gustavo/contract-json/blob/main/governance/operating.json)
+- [Operating model](https://github.com/gardusi-gustavo/json/blob/main/docs/runbooks/operating-model.md)
+- [Operating budgets](https://github.com/gardusi-gustavo/json/blob/main/governance/operating.json)
 
 ## Daily workflow
 
