@@ -24,22 +24,22 @@ One section per local folder. Repositories are alphabetical inside each section.
 
 ### 3. `languages/`
 
-1. [`assembly`](https://github.com/gardusi-gustavo/assembly) — x86-64 GNU assembly reference *(planned)*
-2. [`c`](https://github.com/gardusi-gustavo/c) — C17 library and tests *(planned)*
+1. [`assembly`](https://github.com/gardusi-gustavo/assembly) — x86-64 GNU assembly reference
+2. [`c`](https://github.com/gardusi-gustavo/c) — C17 library and tests
 3. [`cpp`](https://github.com/gardusi-gustavo/cpp) — C++20 algorithms, low-latency utilities, and systems reference
 4. [`csharp`](https://github.com/gardusi-gustavo/csharp) — C# reference implementation
-5. [`css`](https://github.com/gardusi-gustavo/css) — CSS tokens, reset, layout, utilities, and components *(planned)*
+5. [`css`](https://github.com/gardusi-gustavo/css) — CSS tokens, reset, layout, utilities, and components
 6. [`docker`](https://github.com/gardusi-gustavo/docker) — Dockerfiles and multi-stage build patterns
 7. [`go`](https://github.com/gardusi-gustavo/go) — Go module and concurrent systems patterns
 8. [`graphql`](https://github.com/gardusi-gustavo/graphql) — GraphQL SDL query and mutation contracts
-9. [`haskell`](https://github.com/gardusi-gustavo/haskell) — GHC library and assertion tests *(planned)*
-10. [`html`](https://github.com/gardusi-gustavo/html) — Structural HTML partials *(planned)*
+9. [`haskell`](https://github.com/gardusi-gustavo/haskell) — GHC library and assertion tests
+10. [`html`](https://github.com/gardusi-gustavo/html) — Structural HTML partials
 11. [`java`](https://github.com/gardusi-gustavo/java) — Java JVM library and backend patterns
 12. [`json`](https://github.com/gardusi-gustavo/json) — JSON Schema, OpenAPI 3.1, and governance manifests
-13. [`kotlin`](https://github.com/gardusi-gustavo/kotlin) — Kotlin translation of the Java surface with bidirectional JVM interop *(planned)*
+13. [`kotlin`](https://github.com/gardusi-gustavo/kotlin) — Kotlin translation of the Java surface with bidirectional JVM interop
 14. [`lua`](https://github.com/gardusi-gustavo/lua) — Dependency-free Lua helpers for embedded automation
 15. [`markdown`](https://github.com/gardusi-gustavo/markdown) — Markdown templates, standards, and community health files
-16. [`prolog`](https://github.com/gardusi-gustavo/prolog) — SWI-Prolog knowledge base and PLUnit tests *(planned)*
+16. [`prolog`](https://github.com/gardusi-gustavo/prolog) — SWI-Prolog knowledge base and PLUnit tests
 17. [`protobuf`](https://github.com/gardusi-gustavo/protobuf) — Protobuf service definitions and wire contracts
 18. [`python`](https://github.com/gardusi-gustavo/python) — Python ETL pipelines and utility library
 19. [`ruby`](https://github.com/gardusi-gustavo/ruby) — Ruby gem and CLI reference
@@ -76,8 +76,8 @@ directory per repository domain. Git runs over SSH; workflows use the built-in
 | Meta | `meta/` | 1 |
 | Private | `private/` | 1 |
 
-Live public total: **32**. Target: **38**.
-The language count includes the seven planned repositories.
+Public total: **38** after deleting `package-ui`. It is currently 39 because
+that repository still exists.
 
 Workflow logic lives in `yaml`. The former `workflow-*`, `database-*`,
 `package-*`, and `dashboard-*` repositories are retired; no consumer repository
