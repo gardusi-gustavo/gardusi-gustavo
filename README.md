@@ -36,22 +36,23 @@ One section per local folder. Repositories are alphabetical inside each section.
 10. [`html`](https://github.com/gardusi-gustavo/html) — Structural HTML partials *(planned)*
 11. [`java`](https://github.com/gardusi-gustavo/java) — Java JVM library and backend patterns
 12. [`json`](https://github.com/gardusi-gustavo/json) — JSON Schema, OpenAPI 3.1, and governance manifests
-13. [`lua`](https://github.com/gardusi-gustavo/lua) — Dependency-free Lua helpers for embedded automation
-14. [`markdown`](https://github.com/gardusi-gustavo/markdown) — Markdown templates, standards, and community health files
-15. [`prolog`](https://github.com/gardusi-gustavo/prolog) — SWI-Prolog knowledge base and PLUnit tests *(planned)*
-16. [`protobuf`](https://github.com/gardusi-gustavo/protobuf) — Protobuf service definitions and wire contracts
-17. [`python`](https://github.com/gardusi-gustavo/python) — Python ETL pipelines and utility library
-18. [`ruby`](https://github.com/gardusi-gustavo/ruby) — Ruby gem and CLI reference
-19. [`rust`](https://github.com/gardusi-gustavo/rust) — Rust crate reference
-20. [`shell`](https://github.com/gardusi-gustavo/shell) — Portable shell automation and agent tooling
-21. [`sql`](https://github.com/gardusi-gustavo/sql) — Relational DDL, migrations, and query contracts
-22. [`swift`](https://github.com/gardusi-gustavo/swift) — Swift package and Apple runtime patterns
-23. [`terraform`](https://github.com/gardusi-gustavo/terraform) — Terraform modules and Kubernetes examples
-24. [`typescript`](https://github.com/gardusi-gustavo/typescript) — TypeScript and npm utilities
-25. [`wat`](https://github.com/gardusi-gustavo/wat) — Hand-written WebAssembly Text source
-26. [`wit`](https://github.com/gardusi-gustavo/wit) — WebAssembly Component Model interfaces
-27. [`yaml`](https://github.com/gardusi-gustavo/yaml) — Reusable YAML workflows and caller templates
-28. [`zig`](https://github.com/gardusi-gustavo/zig) — Zig memory control and C interoperability
+13. [`kotlin`](https://github.com/gardusi-gustavo/kotlin) — Kotlin translation of the Java surface with bidirectional JVM interop *(planned)*
+14. [`lua`](https://github.com/gardusi-gustavo/lua) — Dependency-free Lua helpers for embedded automation
+15. [`markdown`](https://github.com/gardusi-gustavo/markdown) — Markdown templates, standards, and community health files
+16. [`prolog`](https://github.com/gardusi-gustavo/prolog) — SWI-Prolog knowledge base and PLUnit tests *(planned)*
+17. [`protobuf`](https://github.com/gardusi-gustavo/protobuf) — Protobuf service definitions and wire contracts
+18. [`python`](https://github.com/gardusi-gustavo/python) — Python ETL pipelines and utility library
+19. [`ruby`](https://github.com/gardusi-gustavo/ruby) — Ruby gem and CLI reference
+20. [`rust`](https://github.com/gardusi-gustavo/rust) — Rust crate reference
+21. [`shell`](https://github.com/gardusi-gustavo/shell) — Portable shell automation and agent tooling
+22. [`sql`](https://github.com/gardusi-gustavo/sql) — Relational DDL, migrations, and query contracts
+23. [`swift`](https://github.com/gardusi-gustavo/swift) — Swift package and Apple runtime patterns
+24. [`terraform`](https://github.com/gardusi-gustavo/terraform) — Terraform modules and Kubernetes examples
+25. [`typescript`](https://github.com/gardusi-gustavo/typescript) — TypeScript and npm utilities
+26. [`wat`](https://github.com/gardusi-gustavo/wat) — Hand-written WebAssembly Text source
+27. [`wit`](https://github.com/gardusi-gustavo/wit) — WebAssembly Component Model interfaces
+28. [`yaml`](https://github.com/gardusi-gustavo/yaml) — Reusable YAML workflows and caller templates
+29. [`zig`](https://github.com/gardusi-gustavo/zig) — Zig memory control and C interoperability
 
 ### 4. `meta/`
 
@@ -71,12 +72,12 @@ directory per repository domain. Git runs over SSH; workflows use the built-in
 | :--- | :--- | ---: |
 | Data science | `data-science/` | 5 |
 | Games | `games/` | 3 |
-| Languages and formats | `languages/` | 28 |
+| Languages and formats | `languages/` | 29 |
 | Meta | `meta/` | 1 |
 | Private | `private/` | 1 |
 
-Live public total: **32**. Target: **37**.
-The language count includes the six planned repositories.
+Live public total: **32**. Target: **38**.
+The language count includes the seven planned repositories.
 
 Workflow logic lives in `yaml`. The former `workflow-*`, `database-*`,
 `package-*`, and `dashboard-*` repositories are retired; no consumer repository
