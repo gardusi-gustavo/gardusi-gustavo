@@ -50,9 +50,8 @@ One section per local folder. Repositories are alphabetical inside each section.
 24. [`typescript`](https://github.com/gardusi-gustavo/typescript) — TypeScript and npm utilities
 25. [`wat`](https://github.com/gardusi-gustavo/wat) — Hand-written WebAssembly Text source
 26. [`wit`](https://github.com/gardusi-gustavo/wit) — WebAssembly Component Model interfaces
-27. [`xml`](https://github.com/gardusi-gustavo/xml) — XML Schema contracts and examples *(planned)*
-28. [`yaml`](https://github.com/gardusi-gustavo/yaml) — Reusable YAML workflows and caller templates
-29. [`zig`](https://github.com/gardusi-gustavo/zig) — Zig memory control and C interoperability
+27. [`yaml`](https://github.com/gardusi-gustavo/yaml) — Reusable YAML workflows and caller templates
+28. [`zig`](https://github.com/gardusi-gustavo/zig) — Zig memory control and C interoperability
 
 ### 4. `meta/`
 
@@ -72,12 +71,12 @@ directory per repository domain. Git runs over SSH; workflows use the built-in
 | :--- | :--- | ---: |
 | Data science | `data-science/` | 5 |
 | Games | `games/` | 3 |
-| Languages and formats | `languages/` | 29 |
+| Languages and formats | `languages/` | 28 |
 | Meta | `meta/` | 1 |
 | Private | `private/` | 1 |
 
-Live public total: **32**. Target: **37** without `xml`, **38** with it.
-The language count includes the seven planned repositories.
+Live public total: **32**. Target: **37**.
+The language count includes the six planned repositories.
 
 Workflow logic lives in `yaml`. The former `workflow-*`, `database-*`,
 `package-*`, and `dashboard-*` repositories are retired; no consumer repository
