@@ -97,13 +97,13 @@ The repositories above are mirrored locally as `github/<domain>/<repo>` — one
 directory per repository domain. Git runs over SSH; workflows use the built-in
 `GITHUB_TOKEN` inside each repository.
 
-| Domain | Local prefix | Live | Target |
+| Domain | Local folder | Live | Target |
 | :--- | :--- | ---: | ---: |
-| Applications | `app/` | 5 | 5 |
-| Games | `game/` | 3 | 3 |
-| Contracts | `contract/` | 5 | 6 with `xml` |
-| Packages | `package/` | 18 | 23 |
+| Data science | `data-science/` | 5 | 5 |
+| Games | `games/` | 3 | 3 |
+| Languages and formats | `languages/` | 23 | 29 |
 | Meta | `meta/` | 1 | 1 |
+| Private | `private/` | 1 | 1 |
 
 Live public total: **32**. Target: **37** without `xml`, **38** with it.
 **Private:** 1, operator-only.
@@ -123,10 +123,10 @@ Local workspace: `github/<prefix>/<repo>`, SSH for the operator, and no local co
 
 Prerequisites: git, python3, opencode, and an SSH key registered with GitHub.
 
-1. `mkdir -p ~/github/{app,contract,game,package,meta}`
+1. `mkdir -p ~/github/{data-science,games,languages,meta,private}`
 2. `ssh-keygen -t ed25519 -f ~/.ssh/id_ed25519_github`
 3. Add the public key under Settings, SSH and GPG keys
-4. `git clone git@github.com:gardusi-gustavo/yaml.git ~/github/package/yaml`
+4. `git clone git@github.com:gardusi-gustavo/yaml.git ~/github/languages/yaml`
 5. Clone the rest with their SSH URLs; `opencode` for ongoing work
 
 Every consumer repository runs three imported workflows: `event-pull-request.yml`, `event-release.yml`, and `agent.yml`. The agent is invoked by a comment.
