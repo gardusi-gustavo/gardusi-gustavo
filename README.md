@@ -65,6 +65,12 @@ Alphabetical by the final repository name.
 | [`package-yml`](https://github.com/gardusi-gustavo/package-yml) | Reusable YAML workflow definitions, caller templates, and workflow sync tooling |
 | [`package-zig`](https://github.com/gardusi-gustavo/package-zig) | Zig low-level memory control, C-interop, and cross-compilation reference |
 
+> Pending UI renames: `proto` → `protobuf`, `wit` → `webassembly-interface-types`,
+> and each `package-*` repository to its full language or format name. The
+> [rename map](https://github.com/gardusi-gustavo/package-yml/blob/main/docs/rename-map.md)
+> records the exact list. GitHub redirects keep the current links working until
+> the rename is applied.
+
 ### 4. Meta and governance
 
 | Repository | Description |
