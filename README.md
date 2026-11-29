@@ -6,90 +6,61 @@ Systems software engineer specializing in backend architecture, distributed syst
 
 ## Architecture Portfolio
 
-### 1. Applications
+One section per local folder. Repositories are alphabetical inside each section.
 
-Real, data-owning products. Each application keeps its datasets under `data/`
-and its local schemas under `schemas/`; cross-application database work belongs
-to `sql`.
+### 1. `data-science/`
 
-| Repository | Description |
-| :--- | :--- |
-| [`devops`](https://github.com/gardusi-gustavo/devops) | Internal operations dashboard over local `data/devops/` and `data/progress/` |
-| [`lottery`](https://github.com/gardusi-gustavo/lottery) | Lottery statistics dashboard over local `data/lottery/` |
-| [`news`](https://github.com/gardusi-gustavo/news) | News reader over local `data/news/` |
-| [`stocks`](https://github.com/gardusi-gustavo/stocks) | B3 market dashboard over local `data/stocks/` |
-| [`wiki`](https://github.com/gardusi-gustavo/wiki) | Public wiki and media catalog over local `data/` and `docs/` |
+1. [`devops`](https://github.com/gardusi-gustavo/devops) — internal operations dashboard
+2. [`lottery`](https://github.com/gardusi-gustavo/lottery) — lottery statistics dashboard
+3. [`news`](https://github.com/gardusi-gustavo/news) — news reader
+4. [`stocks`](https://github.com/gardusi-gustavo/stocks) — B3 market dashboard
+5. [`wiki`](https://github.com/gardusi-gustavo/wiki) — public wiki and media catalog
 
-### 2. Games
+### 2. `games/`
 
-Interactive products.
+1. [`crosswords`](https://github.com/gardusi-gustavo/crosswords) — algorithmic crossword puzzle
+2. [`logic-grid`](https://github.com/gardusi-gustavo/logic-grid) — deductive logic-grid puzzle
+3. [`sudoku`](https://github.com/gardusi-gustavo/sudoku) — Sudoku generator and solver
 
-| Repository | Description |
-| :--- | :--- |
-| [`crosswords`](https://github.com/gardusi-gustavo/crosswords) | Algorithmic crossword puzzle application |
-| [`logic-grid`](https://github.com/gardusi-gustavo/logic-grid) | Deductive logic-grid puzzle application |
-| [`sudoku`](https://github.com/gardusi-gustavo/sudoku) | High-performance Sudoku generator and solver |
+### 3. `languages/`
 
-### 3. Languages and formats
+1. [`assembly`](https://github.com/gardusi-gustavo/assembly) — x86-64 GNU assembly reference *(planned)*
+2. [`c`](https://github.com/gardusi-gustavo/c) — C17 library and tests *(planned)*
+3. [`cpp`](https://github.com/gardusi-gustavo/cpp) — C++20 algorithms, low-latency utilities, and systems reference
+4. [`csharp`](https://github.com/gardusi-gustavo/csharp) — C# reference implementation
+5. [`css`](https://github.com/gardusi-gustavo/css) — CSS tokens, reset, layout, utilities, and components *(planned)*
+6. [`docker`](https://github.com/gardusi-gustavo/docker) — Dockerfiles and multi-stage build patterns
+7. [`go`](https://github.com/gardusi-gustavo/go) — Go module and concurrent systems patterns
+8. [`graphql`](https://github.com/gardusi-gustavo/graphql) — GraphQL SDL query and mutation contracts
+9. [`haskell`](https://github.com/gardusi-gustavo/haskell) — GHC library and assertion tests *(planned)*
+10. [`html`](https://github.com/gardusi-gustavo/html) — Structural HTML partials *(planned)*
+11. [`java`](https://github.com/gardusi-gustavo/java) — Java JVM library and backend patterns
+12. [`json`](https://github.com/gardusi-gustavo/json) — JSON Schema, OpenAPI 3.1, and governance manifests
+13. [`lua`](https://github.com/gardusi-gustavo/lua) — Dependency-free Lua helpers for embedded automation
+14. [`markdown`](https://github.com/gardusi-gustavo/markdown) — Markdown templates, standards, and community health files
+15. [`prolog`](https://github.com/gardusi-gustavo/prolog) — SWI-Prolog knowledge base and PLUnit tests *(planned)*
+16. [`protobuf`](https://github.com/gardusi-gustavo/protobuf) — Protobuf service definitions and wire contracts
+17. [`python`](https://github.com/gardusi-gustavo/python) — Python ETL pipelines and utility library
+18. [`ruby`](https://github.com/gardusi-gustavo/ruby) — Ruby gem and CLI reference
+19. [`rust`](https://github.com/gardusi-gustavo/rust) — Rust crate reference
+20. [`shell`](https://github.com/gardusi-gustavo/shell) — Portable shell automation and agent tooling
+21. [`sql`](https://github.com/gardusi-gustavo/sql) — Relational DDL, migrations, and query contracts
+22. [`swift`](https://github.com/gardusi-gustavo/swift) — Swift package and Apple runtime patterns
+23. [`terraform`](https://github.com/gardusi-gustavo/terraform) — Terraform modules and Kubernetes examples
+24. [`typescript`](https://github.com/gardusi-gustavo/typescript) — TypeScript and npm utilities
+25. [`wat`](https://github.com/gardusi-gustavo/wat) — Hand-written WebAssembly Text source
+26. [`wit`](https://github.com/gardusi-gustavo/wit) — WebAssembly Component Model interfaces
+27. [`xml`](https://github.com/gardusi-gustavo/xml) — XML Schema contracts and examples *(planned)*
+28. [`yaml`](https://github.com/gardusi-gustavo/yaml) — Reusable YAML workflows and caller templates
+29. [`zig`](https://github.com/gardusi-gustavo/zig) — Zig memory control and C interoperability
 
-Schemas, formats, and language reference packages, one per extension.
-Alphabetical by the live repository name.
+### 4. `meta/`
 
-| Repository | Description |
-| :--- | :--- |
-| [`cpp`](https://github.com/gardusi-gustavo/cpp) | C++20 algorithms, low-latency utilities, and systems reference |
-| [`csharp`](https://github.com/gardusi-gustavo/csharp) | C# reference implementation |
-| [`docker`](https://github.com/gardusi-gustavo/docker) | Dockerfiles, multi-stage builder patterns, and runtime environment setups |
-| [`go`](https://github.com/gardusi-gustavo/go) | Go module reference and concurrent systems patterns |
-| [`graphql`](https://github.com/gardusi-gustavo/graphql) | Pure GraphQL SDL schemas for query and mutation contracts |
-| [`java`](https://github.com/gardusi-gustavo/java) | Java JVM reference library and enterprise backend patterns |
-| [`json`](https://github.com/gardusi-gustavo/json) | JSON Schema, OpenAPI 3.1 specifications, and account-level governance manifests |
-| [`lua`](https://github.com/gardusi-gustavo/lua) | Dependency-free Lua helpers for embedded automation |
-| [`markdown`](https://github.com/gardusi-gustavo/markdown) | Markdown templates, documentation standards, community health files, and Mermaid diagrams |
-| [`package-ui`](https://github.com/gardusi-gustavo/package-ui) | Current HTML + CSS design system; being split into `html` and `css` |
-| [`protobuf`](https://github.com/gardusi-gustavo/protobuf) | Pure `.proto` service definitions and wire contracts managed via Buf |
-| [`python`](https://github.com/gardusi-gustavo/python) | Python ETL pipelines and utility library |
-| [`ruby`](https://github.com/gardusi-gustavo/ruby) | Ruby / Gem reference implementation |
-| [`rust`](https://github.com/gardusi-gustavo/rust) | Rust crate reference |
-| [`shell`](https://github.com/gardusi-gustavo/shell) | Portable POSIX/Bash automation, git hooks, bundle primitives, and helper scripts |
-| [`sql`](https://github.com/gardusi-gustavo/sql) | Relational DDL schemas, migration blueprints, and query contracts |
-| [`swift`](https://github.com/gardusi-gustavo/swift) | Swift package reference and Apple platform runtime patterns |
-| [`terraform`](https://github.com/gardusi-gustavo/terraform) | Infrastructure as Code modules, HCL blueprints, and Kubernetes manifest examples |
-| [`typescript`](https://github.com/gardusi-gustavo/typescript) | TypeScript / npm utilities and DOM helpers |
-| [`wat`](https://github.com/gardusi-gustavo/wat) | Hand-written WebAssembly Text source, build, and runtime harness |
-| [`wit`](https://github.com/gardusi-gustavo/wit) | WebAssembly Component Model interfaces and worlds (`.wit`) |
-| [`yaml`](https://github.com/gardusi-gustavo/yaml) | Reusable YAML workflow definitions, caller templates, and workflow sync tooling |
-| [`zig`](https://github.com/gardusi-gustavo/zig) | Zig low-level memory control, C-interop, and cross-compilation reference |
+1. [`gardusi-gustavo`](https://github.com/gardusi-gustavo/gardusi-gustavo) — account landing page, portfolio, and organizational overview
 
-### 3a. Planned packages
+### 5. `private/`
 
-These are scaffolded locally. Create the empty repository, then push the local
-branch. `html` and `css` replace `package-ui`; `xml` is the optional 38th public
-repository.
-
-| Repository | Description |
-| :--- | :--- |
-| `assembly` | x86-64 GNU assembly reference |
-| `c` | C17 library and tests |
-| `css` | CSS tokens, reset, layout, utilities, and components |
-| `haskell` | GHC library and tests |
-| `html` | Structural HTML partials |
-| `prolog` | SWI-Prolog knowledge base and PLUnit tests |
-| `xml` | XML Schema contracts and examples |
-
-### 4. Meta and governance
-
-| Repository | Description |
-| :--- | :--- |
-| [`gardusi-gustavo`](https://github.com/gardusi-gustavo/gardusi-gustavo) | Account landing page, architecture portfolio, and organizational overview |
-
-### 5. Private boundary
-
-Operator-only.
-
-| Repository | Description |
-| :--- | :--- |
-| `private` *(Private)* | Secure vault backups, raw notes, and draft incubators for eventual public promotion |
+1. `private` *(Private)* — operator-only vault backups, raw notes, and drafts
 
 ## GitHub metadata
 
@@ -97,16 +68,16 @@ The repositories above are mirrored locally as `github/<domain>/<repo>` — one
 directory per repository domain. Git runs over SSH; workflows use the built-in
 `GITHUB_TOKEN` inside each repository.
 
-| Domain | Local folder | Live | Target |
-| :--- | :--- | ---: | ---: |
-| Data science | `data-science/` | 5 | 5 |
-| Games | `games/` | 3 | 3 |
-| Languages and formats | `languages/` | 23 | 29 |
-| Meta | `meta/` | 1 | 1 |
-| Private | `private/` | 1 | 1 |
+| Domain | Local folder | Repos |
+| :--- | :--- | ---: |
+| Data science | `data-science/` | 5 |
+| Games | `games/` | 3 |
+| Languages and formats | `languages/` | 29 |
+| Meta | `meta/` | 1 |
+| Private | `private/` | 1 |
 
 Live public total: **32**. Target: **37** without `xml`, **38** with it.
-**Private:** 1, operator-only.
+The language count includes the seven planned repositories.
 
 Workflow logic lives in `yaml`. The former `workflow-*`, `database-*`,
 `package-*`, and `dashboard-*` repositories are retired; no consumer repository
