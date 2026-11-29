@@ -32,6 +32,7 @@ Interactive products.
 
 Schemas, formats, and language reference packages, one per extension.
 
+
 | Repository | Description |
 | :--- | :--- |
 | [`package-cpp`](https://github.com/gardusi-gustavo/package-cpp) | C++ algorithms, low-latency utilities, and systems reference |
@@ -39,29 +40,27 @@ Schemas, formats, and language reference packages, one per extension.
 | [`package-docker`](https://github.com/gardusi-gustavo/package-docker) | Dockerfiles, multi-stage builder patterns, and runtime environment setups |
 | [`package-elixir`](https://github.com/gardusi-gustavo/package-elixir) | Elixir / BEAM actor concurrency reference and OTP patterns |
 | [`package-go`](https://github.com/gardusi-gustavo/package-go) | Go module reference and concurrent systems patterns |
-| [`contract-graphql`](https://github.com/gardusi-gustavo/contract-graphql) | Pure GraphQL SDL schemas for query and mutation contracts |
+| [`graphql`](https://github.com/gardusi-gustavo/graphql) | Pure GraphQL SDL schemas for query and mutation contracts |
 | [`package-java`](https://github.com/gardusi-gustavo/package-java) | Java JVM reference library and enterprise backend patterns |
-| [`contract-json`](https://github.com/gardusi-gustavo/contract-json) | JSON Schema definitions and account-level governance manifests |
+| [`json`](https://github.com/gardusi-gustavo/json) | JSON Schema, OpenAPI 3.1 specifications, and account-level governance manifests |
 | [`package-kotlin`](https://github.com/gardusi-gustavo/package-kotlin) | Kotlin JVM/Multiplatform reference (mirroring Java architecture) |
 | [`package-lua`](https://github.com/gardusi-gustavo/package-lua) | Dependency-free Lua helpers for embedded automation |
 | [`package-md`](https://github.com/gardusi-gustavo/package-md) | Reusable Markdown templates, documentation standards, community health files, and Mermaid diagrams |
-| [`contract-openapi`](https://github.com/gardusi-gustavo/contract-openapi) | OpenAPI 3.1 REST specifications for the public devops data plane |
 | [`package-php`](https://github.com/gardusi-gustavo/package-php) | PHP / Composer reference implementation |
-| [`contract-proto`](https://github.com/gardusi-gustavo/contract-proto) | Pure `.proto` service definitions and wire contracts managed via Buf |
+| [`proto`](https://github.com/gardusi-gustavo/proto) | Pure `.proto` service definitions and wire contracts managed via Buf |
 | [`package-python`](https://github.com/gardusi-gustavo/package-python) | Python ETL pipelines and utility library |
 | [`package-rb`](https://github.com/gardusi-gustavo/package-rb) | Ruby / Gem reference implementation |
 | [`package-rs`](https://github.com/gardusi-gustavo/package-rs) | Rust crate reference |
 | [`package-scala`](https://github.com/gardusi-gustavo/package-scala) | Scala 3.3 functional programming, immutable patterns, and JVM concurrency |
 | [`package-sh`](https://github.com/gardusi-gustavo/package-sh) | Portable POSIX/Bash automation, git hooks, bundle primitives, and helper scripts |
-| [`contract-sql`](https://github.com/gardusi-gustavo/contract-sql) | Relational DDL schemas, migration blueprints, and query contracts |
+| [`sql`](https://github.com/gardusi-gustavo/sql) | Relational DDL schemas, migration blueprints, and query contracts |
 | [`package-swift`](https://github.com/gardusi-gustavo/package-swift) | Swift package reference and Apple platform runtime patterns |
 | [`package-terraform`](https://github.com/gardusi-gustavo/package-terraform) | Infrastructure as Code modules, HCL blueprints, and Kubernetes manifest examples |
 | [`package-ts`](https://github.com/gardusi-gustavo/package-ts) | TypeScript / npm utilities and DOM helpers |
 | [`package-ui`](https://github.com/gardusi-gustavo/package-ui) | Pure HTML/CSS design tokens and structural layout partials |
 | [`package-wat`](https://github.com/gardusi-gustavo/package-wat) | Hand-written WebAssembly Text source, build, and runtime harness |
-| [`contract-wit`](https://github.com/gardusi-gustavo/contract-wit) | WebAssembly Component Model interfaces and worlds (`.wit`) |
+| [`wit`](https://github.com/gardusi-gustavo/wit) | WebAssembly Component Model interfaces and worlds (`.wit`) |
 | [`package-zig`](https://github.com/gardusi-gustavo/package-zig) | Zig low-level memory control, C-interop, and cross-compilation reference |
-
 ### 4. Operational data
 
 Datasets and data state.
