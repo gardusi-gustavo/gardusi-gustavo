@@ -6,85 +6,9 @@ Systems software engineer specializing in backend architecture, distributed syst
 
 ## Architecture Portfolio
 
-### -1. Private Boundary
+### 1. Dashboards
 
-| Repository | Description |
-| :--- | :--- |
-| `private` *(Private)* | Secure vault backups, raw notes, and draft incubators for eventual public promotion |
-
-### 0. Meta & Governance
-
-| Repository | Description |
-| :--- | :--- |
-| [`package-yml`](https://github.com/gardusi-gustavo/package-yml) | Reusable Actions workflows, caller templates, and workflow sync tooling |
-| [`gardusi-gustavo`](https://github.com/gardusi-gustavo/gardusi-gustavo) | Account landing page, architecture portfolio, and organizational overview |
-
-### 1. Interface & Data Contracts (`contract-*`)
-
-Pure schema registries, wire formats, REST contracts, relational contracts, and account-level structured governance data:
-
-| Repository | Description |
-| :--- | :--- |
-| [`contract-graphql`](https://github.com/gardusi-gustavo/contract-graphql) | Pure GraphQL SDL schemas for query and mutation contracts |
-| [`contract-json`](https://github.com/gardusi-gustavo/contract-json) | JSON Schema definitions and account-level governance manifests |
-| [`contract-openapi`](https://github.com/gardusi-gustavo/contract-openapi) | OpenAPI 3.1 REST specifications for the public devops data plane |
-| [`contract-proto`](https://github.com/gardusi-gustavo/contract-proto) | Pure `.proto` service definitions and wire contracts managed via Buf |
-| [`contract-sql`](https://github.com/gardusi-gustavo/contract-sql) | Relational DDL schemas, migration blueprints, and query contracts |
-| [`contract-wit`](https://github.com/gardusi-gustavo/contract-wit) | WebAssembly Component Model interfaces and worlds (`.wit`) |
-
-### 2. Language, Runtime & Infra Packages (`package-*`)
-
-Publishable, zero-framework reference libraries, infrastructure modules, database utilities, runtime definitions, and documentation templates:
-
-| Repository | Description |
-| :--- | :--- |
-| [`package-cpp`](https://github.com/gardusi-gustavo/package-cpp) | C++ algorithms, low-latency utilities, and systems reference |
-| [`package-cs`](https://github.com/gardusi-gustavo/package-cs) | C# reference implementation |
-| [`package-docker`](https://github.com/gardusi-gustavo/package-docker) | Dockerfiles, multi-stage builder patterns, and runtime environment setups |
-| [`package-elixir`](https://github.com/gardusi-gustavo/package-elixir) | Elixir / BEAM actor concurrency reference and OTP patterns |
-| [`package-go`](https://github.com/gardusi-gustavo/package-go) | Go module reference and concurrent systems patterns |
-| [`package-java`](https://github.com/gardusi-gustavo/package-java) | Java JVM reference library and enterprise backend patterns |
-| [`package-kotlin`](https://github.com/gardusi-gustavo/package-kotlin) | Kotlin JVM/Multiplatform reference (mirroring Java architecture) |
-| [`package-lua`](https://github.com/gardusi-gustavo/package-lua) | Dependency-free Lua helpers for embedded automation |
-| [`package-md`](https://github.com/gardusi-gustavo/package-md) | Reusable Markdown templates, documentation standards, community health files, and Mermaid diagrams |
-| [`package-php`](https://github.com/gardusi-gustavo/package-php) | PHP / Composer reference implementation |
-| [`package-python`](https://github.com/gardusi-gustavo/package-python) | Python ETL pipelines and utility library |
-| [`package-rb`](https://github.com/gardusi-gustavo/package-rb) | Ruby / Gem reference implementation |
-| [`package-rs`](https://github.com/gardusi-gustavo/package-rs) | Rust crate reference |
-| [`package-scala`](https://github.com/gardusi-gustavo/package-scala) | Scala 3.3 functional programming, immutable patterns, and JVM concurrency |
-| [`package-sh`](https://github.com/gardusi-gustavo/package-sh) | Portable POSIX/Bash automation, git hooks, bundle primitives, and helper scripts |
-| [`package-swift`](https://github.com/gardusi-gustavo/package-swift) | Swift package reference and Apple platform runtime patterns |
-| [`package-terraform`](https://github.com/gardusi-gustavo/package-terraform) | Infrastructure as Code modules, HCL blueprints, and Kubernetes manifest examples |
-| [`package-ts`](https://github.com/gardusi-gustavo/package-ts) | TypeScript / npm utilities and DOM helpers |
-| [`package-ui`](https://github.com/gardusi-gustavo/package-ui) | Pure HTML/CSS design tokens and structural layout partials |
-| [`package-wat`](https://github.com/gardusi-gustavo/package-wat) | Hand-written WebAssembly Text source, build, and runtime harness |
-| [`package-zig`](https://github.com/gardusi-gustavo/package-zig) | Zig low-level memory control, C-interop, and cross-compilation reference |
-
-### 3. Operational Data State (`database-*`)
-
-Public raw data lakes, daily datasets, validation schemas, and seeds partitioned by domain:
-
-| Repository | Description |
-| :--- | :--- |
-| [`database-devops`](https://github.com/gardusi-gustavo/database-devops) | Sanitized repository health data, workflow metrics, and backup verification summaries |
-| [`database-lottery`](https://github.com/gardusi-gustavo/database-lottery) | Historical lottery draws, statistical result datasets, and validation seeds |
-| [`database-news`](https://github.com/gardusi-gustavo/database-news) | Aggregated news feed indices, daily article metadata, and text datasets |
-| [`database-stocks`](https://github.com/gardusi-gustavo/database-stocks) | Historical ticker data, daily market metrics, and quantitative datasets |
-| [`database-wiki`](https://github.com/gardusi-gustavo/database-wiki) | Structured knowledge-base pages and wiki indices consumed by dashboard-wiki |
-
-### 4. Interactive Games (`game-*`)
-
-Algorithmic puzzle platforms and interactive applications:
-
-| Repository | Description |
-| :--- | :--- |
-| [`game-crosswords`](https://github.com/gardusi-gustavo/game-crosswords) | Algorithmic crossword puzzle application |
-| [`game-logic-grid`](https://github.com/gardusi-gustavo/game-logic-grid) | Deductive logic-grid puzzle application |
-| [`game-sudoku`](https://github.com/gardusi-gustavo/game-sudoku) | High-performance Sudoku generator and solver |
-
-### 5. Consumer Dashboards (`dashboard-*`)
-
-Static client-side UI interfaces and internal operations consoles consuming `database-*` and `package-ui`:
+Client-facing dashboards and consoles.
 
 | Repository | Description |
 | :--- | :--- |
@@ -94,7 +18,78 @@ Static client-side UI interfaces and internal operations consoles consuming `dat
 | [`dashboard-stocks`](https://github.com/gardusi-gustavo/dashboard-stocks) | Web interface for market analytics and stock metrics |
 | [`dashboard-wiki`](https://github.com/gardusi-gustavo/dashboard-wiki) | Personal knowledge base and system architecture specs |
 
----
+### 2. Games
+
+Interactive products.
+
+| Repository | Description |
+| :--- | :--- |
+| [`game-crosswords`](https://github.com/gardusi-gustavo/game-crosswords) | Algorithmic crossword puzzle application |
+| [`game-logic-grid`](https://github.com/gardusi-gustavo/game-logic-grid) | Deductive logic-grid puzzle application |
+| [`game-sudoku`](https://github.com/gardusi-gustavo/game-sudoku) | High-performance Sudoku generator and solver |
+
+### 3. Languages and formats
+
+Schemas, formats, and language reference packages, one per extension.
+
+| Repository | Description |
+| :--- | :--- |
+| [`package-cpp`](https://github.com/gardusi-gustavo/package-cpp) | C++ algorithms, low-latency utilities, and systems reference |
+| [`package-cs`](https://github.com/gardusi-gustavo/package-cs) | C# reference implementation |
+| [`package-docker`](https://github.com/gardusi-gustavo/package-docker) | Dockerfiles, multi-stage builder patterns, and runtime environment setups |
+| [`package-elixir`](https://github.com/gardusi-gustavo/package-elixir) | Elixir / BEAM actor concurrency reference and OTP patterns |
+| [`package-go`](https://github.com/gardusi-gustavo/package-go) | Go module reference and concurrent systems patterns |
+| [`contract-graphql`](https://github.com/gardusi-gustavo/contract-graphql) | Pure GraphQL SDL schemas for query and mutation contracts |
+| [`package-java`](https://github.com/gardusi-gustavo/package-java) | Java JVM reference library and enterprise backend patterns |
+| [`contract-json`](https://github.com/gardusi-gustavo/contract-json) | JSON Schema definitions and account-level governance manifests |
+| [`package-kotlin`](https://github.com/gardusi-gustavo/package-kotlin) | Kotlin JVM/Multiplatform reference (mirroring Java architecture) |
+| [`package-lua`](https://github.com/gardusi-gustavo/package-lua) | Dependency-free Lua helpers for embedded automation |
+| [`package-md`](https://github.com/gardusi-gustavo/package-md) | Reusable Markdown templates, documentation standards, community health files, and Mermaid diagrams |
+| [`contract-openapi`](https://github.com/gardusi-gustavo/contract-openapi) | OpenAPI 3.1 REST specifications for the public devops data plane |
+| [`package-php`](https://github.com/gardusi-gustavo/package-php) | PHP / Composer reference implementation |
+| [`contract-proto`](https://github.com/gardusi-gustavo/contract-proto) | Pure `.proto` service definitions and wire contracts managed via Buf |
+| [`package-python`](https://github.com/gardusi-gustavo/package-python) | Python ETL pipelines and utility library |
+| [`package-rb`](https://github.com/gardusi-gustavo/package-rb) | Ruby / Gem reference implementation |
+| [`package-rs`](https://github.com/gardusi-gustavo/package-rs) | Rust crate reference |
+| [`package-scala`](https://github.com/gardusi-gustavo/package-scala) | Scala 3.3 functional programming, immutable patterns, and JVM concurrency |
+| [`package-sh`](https://github.com/gardusi-gustavo/package-sh) | Portable POSIX/Bash automation, git hooks, bundle primitives, and helper scripts |
+| [`contract-sql`](https://github.com/gardusi-gustavo/contract-sql) | Relational DDL schemas, migration blueprints, and query contracts |
+| [`package-swift`](https://github.com/gardusi-gustavo/package-swift) | Swift package reference and Apple platform runtime patterns |
+| [`package-terraform`](https://github.com/gardusi-gustavo/package-terraform) | Infrastructure as Code modules, HCL blueprints, and Kubernetes manifest examples |
+| [`package-ts`](https://github.com/gardusi-gustavo/package-ts) | TypeScript / npm utilities and DOM helpers |
+| [`package-ui`](https://github.com/gardusi-gustavo/package-ui) | Pure HTML/CSS design tokens and structural layout partials |
+| [`package-wat`](https://github.com/gardusi-gustavo/package-wat) | Hand-written WebAssembly Text source, build, and runtime harness |
+| [`contract-wit`](https://github.com/gardusi-gustavo/contract-wit) | WebAssembly Component Model interfaces and worlds (`.wit`) |
+| [`package-zig`](https://github.com/gardusi-gustavo/package-zig) | Zig low-level memory control, C-interop, and cross-compilation reference |
+
+### 4. Operational data
+
+Datasets and data state.
+
+| Repository | Description |
+| :--- | :--- |
+| [`database-devops`](https://github.com/gardusi-gustavo/database-devops) | Sanitized repository health data, workflow metrics, and backup verification summaries |
+| [`database-lottery`](https://github.com/gardusi-gustavo/database-lottery) | Historical lottery draws, statistical result datasets, and validation seeds |
+| [`database-news`](https://github.com/gardusi-gustavo/database-news) | Aggregated news feed indices, daily article metadata, and text datasets |
+| [`database-stocks`](https://github.com/gardusi-gustavo/database-stocks) | Historical ticker data, daily market metrics, and quantitative datasets |
+| [`database-wiki`](https://github.com/gardusi-gustavo/database-wiki) | Structured knowledge-base pages and wiki indices consumed by dashboard-wiki |
+
+### 5. Meta and governance
+
+Workflows, templates, and the account profile.
+
+| Repository | Description |
+| :--- | :--- |
+| [`gardusi-gustavo`](https://github.com/gardusi-gustavo/gardusi-gustavo) | Account landing page, architecture portfolio, and organizational overview |
+| [`package-yml`](https://github.com/gardusi-gustavo/package-yml) | Reusable Actions workflows, caller templates, and workflow sync tooling |
+
+### 6. Private boundary
+
+Operator-only.
+
+| Repository | Description |
+| :--- | :--- |
+| `private` *(Private)* | Secure vault backups, raw notes, and draft incubators for eventual public promotion |
 
 ## GitHub metadata
 
